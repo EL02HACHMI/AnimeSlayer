@@ -128,7 +128,8 @@ app.get("/api/episode-comments/:id/replies", async (req, res) => {
 // Stats de notation d'un anime
 app.get("/api/animes/:id/stats", async (req, res) => {
   try {
-    res.json(await apiGetJson("animes/get-anime-stats", { anime_id: Number(req.params.id) }));
+    // get-anime-stats attend des query params normaux (vérifié en test)
+    res.json(await apiGetParams("animes/get-anime-stats", { anime_id: req.params.id }));
   } catch (e) { res.status(502).json({ error: String(e) }); }
 });
 
