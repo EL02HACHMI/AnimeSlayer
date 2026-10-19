@@ -142,4 +142,16 @@ app.get("/api/filters", async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Anime Slayer web app → http://localhost:${PORT}`));
+const server = app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Anime Slayer web app → http://localhost:${PORT} (aussi accessible via l'IP de cette machine)`);
+});
+server.on('error', (err) => {
+  if (err.code === 'EADDRINUSE') {
+    console.error(`ERREUR: le port ${PORT} est déjà utilisé.`);
+    console.error(`- Soit l'app tourne déjà (ouvrez simplement http://localhost:${PORT})`);
+    console.error(`- Soit un autre programme occupe ce port : relancez avec un autre port → PORT=4000 node server.js`);
+  } else {
+    console.error('ERREUR serveur:', err.message);
+  }
+  process.exit(1);
+});
