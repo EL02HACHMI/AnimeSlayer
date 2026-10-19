@@ -1,0 +1,77 @@
+###### Class com.twitter.sdk.android.core.models.MentionEntity (com.twitter.sdk.android.core.models.MentionEntity)
+.class public Lcom/twitter/sdk/android/core/models/MentionEntity;
+.super Lcom/twitter/sdk/android/core/models/Entity;
+.source "MentionEntity.java"
+
+
+# instance fields
+.field public final id:J
+    .annotation runtime Lka/c;
+        value = "id"
+    .end annotation
+.end field
+
+.field public final idStr:Ljava/lang/String;
+    .annotation runtime Lka/c;
+        value = "id_str"
+    .end annotation
+.end field
+
+.field public final name:Ljava/lang/String;
+    .annotation runtime Lka/c;
+        value = "name"
+    .end annotation
+.end field
+
+.field public final screenName:Ljava/lang/String;
+    .annotation runtime Lka/c;
+        value = "screen_name"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;II)V
+    .registers 8
+
+    .line 1
+    invoke-direct {p0, p6, p7}, Lcom/twitter/sdk/android/core/models/Entity;-><init>(II)V
+
+    .line 2
+    iput-wide p1, p0, Lcom/twitter/sdk/android/core/models/MentionEntity;->id:J
+
+    .line 3
+    iput-object p3, p0, Lcom/twitter/sdk/android/core/models/MentionEntity;->idStr:Ljava/lang/String;
+
+    .line 4
+    iput-object p4, p0, Lcom/twitter/sdk/android/core/models/MentionEntity;->name:Ljava/lang/String;
+
+    .line 5
+    iput-object p5, p0, Lcom/twitter/sdk/android/core/models/MentionEntity;->screenName:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic getEnd()I
+    .registers 2
+
+    .line 1
+    invoke-super {p0}, Lcom/twitter/sdk/android/core/models/Entity;->getEnd()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public bridge synthetic getStart()I
+    .registers 2
+
+    .line 1
+    invoke-super {p0}, Lcom/twitter/sdk/android/core/models/Entity;->getStart()I
+
+    move-result v0
+
+    return v0
+.end method

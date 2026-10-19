@@ -1,0 +1,4 @@
+###### Class com.google.firebase.FirebaseApiNotAvailableException (com.google.firebase.FirebaseApiNotAvailableException)
+.class public Lcom/google/firebase/FirebaseApiNotAvailableException;
+.super Lcom/google/firebase/FirebaseException;
+.source "com.google.android.gms:play-services-basement@@17.6.0"

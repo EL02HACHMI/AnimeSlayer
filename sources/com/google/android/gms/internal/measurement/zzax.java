@@ -1,0 +1,41 @@
+package com.google.android.gms.internal.measurement;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-measurement@@19.0.2 */
+/* JADX INFO: loaded from: classes.dex */
+public final class zzax {
+    public final Map<String, zzaw> zza = new HashMap();
+    public final zzbj zzb = new zzbj();
+
+    public zzax() {
+        zzb(new zzav());
+        zzb(new zzay());
+        zzb(new zzaz());
+        zzb(new zzbc());
+        zzb(new zzbh());
+        zzb(new zzbi());
+        zzb(new zzbk());
+    }
+
+    public final zzap zza(zzg zzgVar, zzap zzapVar) {
+        zzh.zzc(zzgVar);
+        if (!(zzapVar instanceof zzaq)) {
+            return zzapVar;
+        }
+        zzaq zzaqVar = (zzaq) zzapVar;
+        ArrayList<zzap> arrayListZzc = zzaqVar.zzc();
+        String strZzb = zzaqVar.zzb();
+        return (this.zza.containsKey(strZzb) ? this.zza.get(strZzb) : this.zzb).zza(strZzb, zzgVar, arrayListZzc);
+    }
+
+    public final void zzb(zzaw zzawVar) {
+        Iterator<zzbl> it2 = zzawVar.zza.iterator();
+        while (it2.hasNext()) {
+            this.zza.put(it2.next().zzb().toString(), zzawVar);
+        }
+    }
+}

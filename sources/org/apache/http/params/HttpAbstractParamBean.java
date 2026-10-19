@@ -1,0 +1,13 @@
+package org.apache.http.params;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class HttpAbstractParamBean {
+    public final HttpParams params;
+
+    public HttpAbstractParamBean(HttpParams httpParams) {
+        if (httpParams == null) {
+            throw new IllegalArgumentException("HTTP parameters may not be null");
+        }
+        this.params = httpParams;
+    }
+}

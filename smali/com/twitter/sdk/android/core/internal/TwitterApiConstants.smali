@@ -1,0 +1,60 @@
+###### Class com.twitter.sdk.android.core.internal.TwitterApiConstants (com.twitter.sdk.android.core.internal.TwitterApiConstants)
+.class public Lcom/twitter/sdk/android/core/internal/TwitterApiConstants;
+.super Ljava/lang/Object;
+.source "TwitterApiConstants.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/twitter/sdk/android/core/internal/TwitterApiConstants$Errors;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+###### Class com.twitter.sdk.android.core.internal.TwitterApiConstants.Errors (com.twitter.sdk.android.core.internal.TwitterApiConstants$Errors)
+.class public Lcom/twitter/sdk/android/core/internal/TwitterApiConstants$Errors;
+.super Ljava/lang/Object;
+.source "TwitterApiConstants.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/twitter/sdk/android/core/internal/TwitterApiConstants;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Errors"
+.end annotation
+
+
+# static fields
+.field public static final ALREADY_FAVORITED:I = 0x8b
+
+.field public static final ALREADY_UNFAVORITED:I = 0x90
+
+.field public static final APP_AUTH_ERROR_CODE:I = 0x59
+
+.field public static final GUEST_AUTH_ERROR_CODE:I = 0xef
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

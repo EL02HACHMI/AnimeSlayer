@@ -1,0 +1,35 @@
+###### Class com.twitter.sdk.android.core.models.ApiError (com.twitter.sdk.android.core.models.ApiError)
+.class public Lcom/twitter/sdk/android/core/models/ApiError;
+.super Ljava/lang/Object;
+.source "ApiError.java"
+
+
+# instance fields
+.field public final code:I
+    .annotation runtime Lka/c;
+        value = "code"
+    .end annotation
+.end field
+
+.field public final message:Ljava/lang/String;
+    .annotation runtime Lka/c;
+        value = "message"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;I)V
+    .registers 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lcom/twitter/sdk/android/core/models/ApiError;->message:Ljava/lang/String;
+
+    .line 3
+    iput p2, p0, Lcom/twitter/sdk/android/core/models/ApiError;->code:I
+
+    return-void
+.end method

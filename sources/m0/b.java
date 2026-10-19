@@ -1,0 +1,97 @@
+package m0;
+
+import android.os.Build;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.Parcelable;
+import android.util.Size;
+import android.util.SizeF;
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: Bundle.kt */
+/* JADX INFO: loaded from: classes.dex */
+public final class b {
+    public static final Bundle a(vb.i<String, ? extends Object>... iVarArr) {
+        jc.l.f(iVarArr, "pairs");
+        Bundle bundle = new Bundle(iVarArr.length);
+        int length = iVarArr.length;
+        int i10 = 0;
+        while (i10 < length) {
+            vb.i<String, ? extends Object> iVar = iVarArr[i10];
+            i10++;
+            String strA = iVar.a();
+            Object objB = iVar.b();
+            if (objB == null) {
+                bundle.putString(strA, null);
+            } else if (objB instanceof Boolean) {
+                bundle.putBoolean(strA, ((Boolean) objB).booleanValue());
+            } else if (objB instanceof Byte) {
+                bundle.putByte(strA, ((Number) objB).byteValue());
+            } else if (objB instanceof Character) {
+                bundle.putChar(strA, ((Character) objB).charValue());
+            } else if (objB instanceof Double) {
+                bundle.putDouble(strA, ((Number) objB).doubleValue());
+            } else if (objB instanceof Float) {
+                bundle.putFloat(strA, ((Number) objB).floatValue());
+            } else if (objB instanceof Integer) {
+                bundle.putInt(strA, ((Number) objB).intValue());
+            } else if (objB instanceof Long) {
+                bundle.putLong(strA, ((Number) objB).longValue());
+            } else if (objB instanceof Short) {
+                bundle.putShort(strA, ((Number) objB).shortValue());
+            } else if (objB instanceof Bundle) {
+                bundle.putBundle(strA, (Bundle) objB);
+            } else if (objB instanceof CharSequence) {
+                bundle.putCharSequence(strA, (CharSequence) objB);
+            } else if (objB instanceof Parcelable) {
+                bundle.putParcelable(strA, (Parcelable) objB);
+            } else if (objB instanceof boolean[]) {
+                bundle.putBooleanArray(strA, (boolean[]) objB);
+            } else if (objB instanceof byte[]) {
+                bundle.putByteArray(strA, (byte[]) objB);
+            } else if (objB instanceof char[]) {
+                bundle.putCharArray(strA, (char[]) objB);
+            } else if (objB instanceof double[]) {
+                bundle.putDoubleArray(strA, (double[]) objB);
+            } else if (objB instanceof float[]) {
+                bundle.putFloatArray(strA, (float[]) objB);
+            } else if (objB instanceof int[]) {
+                bundle.putIntArray(strA, (int[]) objB);
+            } else if (objB instanceof long[]) {
+                bundle.putLongArray(strA, (long[]) objB);
+            } else if (objB instanceof short[]) {
+                bundle.putShortArray(strA, (short[]) objB);
+            } else if (objB instanceof Object[]) {
+                Class<?> componentType = objB.getClass().getComponentType();
+                jc.l.c(componentType);
+                if (Parcelable.class.isAssignableFrom(componentType)) {
+                    bundle.putParcelableArray(strA, (Parcelable[]) objB);
+                } else if (String.class.isAssignableFrom(componentType)) {
+                    bundle.putStringArray(strA, (String[]) objB);
+                } else if (CharSequence.class.isAssignableFrom(componentType)) {
+                    bundle.putCharSequenceArray(strA, (CharSequence[]) objB);
+                } else {
+                    if (!Serializable.class.isAssignableFrom(componentType)) {
+                        throw new IllegalArgumentException("Illegal value array type " + ((Object) componentType.getCanonicalName()) + " for key \"" + strA + '\"');
+                    }
+                    bundle.putSerializable(strA, (Serializable) objB);
+                }
+            } else if (objB instanceof Serializable) {
+                bundle.putSerializable(strA, (Serializable) objB);
+            } else {
+                int i11 = Build.VERSION.SDK_INT;
+                if (i11 >= 18 && (objB instanceof IBinder)) {
+                    bundle.putBinder(strA, (IBinder) objB);
+                } else if (i11 >= 21 && (objB instanceof Size)) {
+                    bundle.putSize(strA, (Size) objB);
+                } else {
+                    if (i11 < 21 || !(objB instanceof SizeF)) {
+                        throw new IllegalArgumentException("Illegal value type " + ((Object) objB.getClass().getCanonicalName()) + " for key \"" + strA + '\"');
+                    }
+                    bundle.putSizeF(strA, (SizeF) objB);
+                }
+            }
+        }
+        return bundle;
+    }
+}

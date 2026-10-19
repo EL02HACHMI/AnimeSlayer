@@ -1,0 +1,12 @@
+###### Class com.google.android.gms.internal.measurement.zzqe (com.google.android.gms.internal.measurement.zzqe)
+.class public interface abstract Lcom/google/android/gms/internal/measurement/zzqe;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-measurement-impl@@19.0.2"
+
+
+# virtual methods
+.method public abstract zza()Z
+.end method
+
+.method public abstract zzb()Z
+.end method

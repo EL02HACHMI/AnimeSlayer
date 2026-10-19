@@ -1,0 +1,7 @@
+package jc;
+
+/* JADX INFO: compiled from: ClassBasedDeclarationContainer.kt */
+/* JADX INFO: loaded from: classes2.dex */
+public interface d extends oc.c {
+    Class<?> a();
+}
