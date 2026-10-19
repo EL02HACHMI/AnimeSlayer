@@ -26,3 +26,13 @@ node server.js        # → http://localhost:3000
 | GET /api/filters | Genres/types/studios (dropdowns) |
 
 Variables d'env : `ANIME_CLIENT_ID`, `ANIME_CLIENT_SECRET`, `PORT`.
+
+## Lancement
+```bash
+cd anime-webapp
+npm install        # une seule fois
+npm start          # ou: node server.js
+```
+Puis ouvrir http://localhost:3000
+- Port occupé (EADDRINUSE) ? Le serveur affiche un message clair ; changez de port : `PORT=4000 npm start`
+- Accessible depuis un autre appareil/conteneur : le serveur écoute sur 0.0.0.0 → http://IP-de-la-machine:3000
