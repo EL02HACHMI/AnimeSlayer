@@ -48,7 +48,8 @@ app.get("/api/animes", async (req, res) => {
   try {
     const { q, page = 0, limit = 30, list_type = "latest_episodes", genre, type, status, season, year } = req.query;
     const json = { list_type, _limit: Number(limit), _offset: Number(page) * Number(limit) };
-    if (q) json.search_param = q;
+    // champ de recherche vérifié en test : "anime_name" (avec list_type=filter)
+    if (q) { json.list_type = "filter"; json.anime_name = q; }
     if (genre) json.genre = genre;
     if (type) json.type = type;
     if (status) json.status = status;
